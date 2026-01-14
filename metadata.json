@@ -1,0 +1,7 @@
+{
+  "name": "Mission First Strategies Resource Guide",
+  "description": "A comprehensive portal providing essential resources, support services, and an AI-powered assistant for military veterans and spouses.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
